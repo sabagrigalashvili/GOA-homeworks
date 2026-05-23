@@ -1,0 +1,13 @@
+name = input("input ur name")
+lastname = input("inout ur last name")
+age = input("input ur age")
+favnumber = input("input ur fav number")
+favcolor = input("input ur fav color")
+city = input("input ur city")
+
+print(name)
+print(lastname)
+print(age)
+print(favnumber)
+print(favcolor)
+print(city)
