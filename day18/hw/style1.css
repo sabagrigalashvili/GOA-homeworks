@@ -1,0 +1,15 @@
+div {
+    background-color: #333;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    padding: 10px;
+    color: white;
+}
+
+.red-title {
+    background-color: red;
+    color: black;
+}

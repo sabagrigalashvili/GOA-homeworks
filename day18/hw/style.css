@@ -1,0 +1,17 @@
+div {
+    border: 2px solid black;
+    border-radius: 10px;
+    background-color: lightgray;
+    padding: 15px;
+    width: 250px;
+}
+
+p {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.price {
+    font-size: 24px;
+}

@@ -1,0 +1,17 @@
+h1{
+    color: red;
+    background-color: blue;
+    padding: 20px;
+    border-radius: 20px ;
+    border: 2px solid black;
+    margin: 60px;
+}
+
+h2{
+    color: white;
+    background-color: red;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px solid black;
+    margin: 60px;
+}

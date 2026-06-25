@@ -1,0 +1,33 @@
+h1 {
+    text-align: center;
+    color: red;
+    background-color: black;
+    padding: 20px;
+    border-radius: 20px;
+    border: 2px dashed gray;
+    margin: 60px;
+}
+
+h3 {
+    color: red;
+}
+
+#div1 {
+
+    text-align: center;
+    background-color: white;
+    min-width: 100%;
+
+}
+
+#div1 h3 {
+    text-align: left;
+    background-color: white;
+    width: fit-content;
+    padding-left: 1300px;
+}
+
+.rame{
+    background-color: black;
+    padding: 10px;
+}
