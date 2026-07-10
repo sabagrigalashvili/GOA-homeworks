@@ -1,0 +1,31 @@
+/* text-align
+ტექსტის გასწორებისთვის გამოიყენება.
+left, right, center, justify.
+*/
+
+/* text-decoration-line
+ამატებს ხაზს ტექსტზე.
+underline, overline, line-through, none.
+*/
+
+/* text-decoration-color
+განსაზღვრავს დეკორაციის ფერს.
+*/
+
+/* text-decoration-style
+განსაზღვრავს დეკორაციის სტილს.
+solid, dashed, dotted, double, wavy.
+*/
+
+/* text-decoration
+აერთიანებს text-decoration-line,
+text-decoration-color და
+text-decoration-style კუთვნილებებს.
+*/
+
+/* text-shadow
+ტექსტს უმატებს ჩრდილს.
+
+სინტაქსი:
+text-shadow: x y blur color;
+*/

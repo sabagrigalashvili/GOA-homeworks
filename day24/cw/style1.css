@@ -1,0 +1,23 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+
+    border: 2px solid black;
+    padding: 10px;
+    margin: auto;
+}
+
+.box {
+    width: 120px;
+    height: 80px;
+    background-color: cornflowerblue;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

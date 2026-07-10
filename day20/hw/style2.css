@@ -1,0 +1,53 @@
+
+h1{
+    text-align:center;
+}
+
+p{
+    text-align:right;
+}
+
+
+h2{
+    text-decoration-line:underline;
+}
+
+h3{
+    text-decoration-line:line-through;
+}
+
+
+h2{
+    text-decoration-color:red;
+}
+
+h3{
+    text-decoration-color:blue;
+}
+
+
+h2{
+    text-decoration-style:dotted;
+}
+
+h3{
+    text-decoration-style:wavy;
+}
+
+
+a{
+    text-decoration:underline green solid;
+}
+
+p{
+    text-decoration:overline purple dashed;
+}
+
+
+h1{
+    text-shadow:2px 2px 2px gray;
+}
+
+h2{
+    text-shadow:1px 1px 1px black;
+}

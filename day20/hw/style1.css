@@ -1,0 +1,84 @@
+h1{
+    text-align:center;
+    text-shadow:3px 3px 5px gray;
+}
+
+h2{
+    text-decoration-line:underline;
+    text-decoration-color:red;
+    text-decoration-style:solid;
+}
+
+h3{
+    text-decoration:overline blue dashed;
+    text-align: end;
+}
+
+p{
+    text-align:justify;
+}
+
+.p1{
+    text-align: center;
+    text-decoration:underline cornflowerblue solid;
+}
+
+.p2{
+    text-align: center;
+    text-decoration-line:underline;
+    text-decoration-color:red;
+}
+
+.p3{
+    text-align: center;
+    text-decoration-line:underline;
+    text-decoration-style:dotted;
+    text-decoration-color:blue;
+}
+
+.p4{
+    text-align: center;
+    text-shadow:2px 2px 4px black;
+}
+
+.p5{
+    text-align: center;
+    text-decoration:underline orange wavy;
+}
+
+img{
+    width:200px;
+    height:150px;
+    margin: 45px;
+
+}
+
+.cl1{
+    background-color: yellow;
+    border: solid cornflowerblue;
+    margin: 20px;
+}
+
+.cl2{
+    background-color: orange;
+    border: solid orangered;
+    margin: 20px;
+}
+
+.cl3{
+    background-color: greenyellow;
+    border: solid green;
+    margin: 20px;
+}
+
+.cl4{
+    background-color: brown;
+    border: solid green;
+    margin: 20px;
+}
+
+.cl5{
+    background-color: yellow;
+    border: solid gold;
+    margin: 20px;
+}

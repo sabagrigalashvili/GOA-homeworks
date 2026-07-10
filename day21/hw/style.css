@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to bottom, #4b8faa, white);
+}
+
+header{
+    background: linear-gradient(to right, green, limegreen, darkgreen);
+    color: white;
+    padding: 30px;
+}
+
+.hero{
+    width: 80%;
+    height: 300px;
+    margin: 30px auto;
+    border-radius: 20px;
+    background: radial-gradient(circle at center, yellow, orange, red);
+    color: white
+}
+
+.card{
+    width: 300px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    background: linear-gradient(to top right, cyan, blue, navy);
+}
+
+footer{
+    padding: 20px;
+    color: white;
+    background: linear-gradient(180deg, black, gray, white);
+}

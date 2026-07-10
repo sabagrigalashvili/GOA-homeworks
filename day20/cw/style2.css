@@ -1,0 +1,19 @@
+.shadow1 {
+    text-shadow: 2px 2px red;
+}
+
+.shadow2 {
+    text-shadow: 3px 3px 5px blue;
+}
+
+.shadow3 {
+    text-shadow: -2px -2px green;
+}
+
+.shadow4 {
+    text-shadow: 0 0 10px purple;
+}
+
+.shadow5 {
+    text-shadow: 4px 4px 8px orange;
+}

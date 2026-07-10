@@ -1,0 +1,17 @@
+.green {
+    width: 150px;
+    height: 150px;
+    background-color: green;
+    position: relative;
+    top: 50px;
+    left: 50px;
+    z-index: 2;
+}
+
+.red {
+    width: 150px;
+    height: 150px;
+    background-color: red;
+    position: relative;
+    z-index: 1;
+}

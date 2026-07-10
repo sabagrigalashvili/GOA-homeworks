@@ -1,0 +1,50 @@
+/* :hover - მოქმედებს, როცა მაუსის კურსორი ელემენტზეა */
+button:hover {
+    background-color: blue;
+    color: white;
+}
+/* მაგალითი 2 */
+p:hover {
+    color: red;
+}
+
+
+/* :active - მოქმედებს, როცა ელემენტს აჭერენ */
+button:active {
+    background-color: green;
+}
+/* მაგალითი 2 */
+a:active {
+    color: orange;
+}
+
+
+/* :link - ჯერ არანანახი (აუნახავი) ბმული */
+a:link {
+    color: blue;
+}
+/* მაგალითი 2 */
+body a:link {
+    text-decoration: none;
+}
+
+
+/* :visited - უკვე მონახულებული ბმული */
+a:visited {
+    color: purple;
+}
+/* მაგალითი 2 */
+body a:visited {
+    color: gray;
+}
+
+
+/* :disabled - გათიშული (გამორთული) ფორმის ელემენტი */
+input:disabled {
+    background-color: lightgray;
+}
+/* მაგალითი 2 */
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}

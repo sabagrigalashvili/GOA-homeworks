@@ -1,0 +1,16 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-color: black;
+
+}
+
+div:hover {
+    background-color: gray;
+    height: 100px;
+
+}
+
+div:active {
+    background-color: rgb(205, 201, 201);
+}
