@@ -1,0 +1,50 @@
+body {
+    background-color: rgb(186, 205, 241);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.background {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(186, 205, 241);
+
+}.imagediv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.box {
+    background-color: white;
+    height: 300;
+    width: 300;
+}
+.image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+}
+
+.text {
+    text-align: center;
+}
+.dark {
+    text-align: center;
+    color: black;
+}
+.whitebox {
+    background-color: white;
+    height: 300px;
+    width: 250px;
+    border-radius: 15px;
+}
+.light {
+    color: rgb(95, 95, 95);
+    text-align: center;
+}

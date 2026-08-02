@@ -1,0 +1,47 @@
+
+.box{
+    width:100px;
+    height:100px;
+    background:seagreen;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+/* flex-start - ელემენტები იწყობა დასაწყისში */
+
+/* center - ელემენტები განლაგებულია ცენტრში */
+
+/* flex-end - ელემენტები იწყობა ბოლოში */
+
+/* space-between - პოლოირველი დასაწყისშია, ბ ბოლოში, დანარჩენებს შორის თანაბარი დაშორებაა */
+
+/* space-around - თითოეულ ელემენტს ორივე მხარეს აქვს სივრცე */
+
+/* space-evenly - ყველა დაშორება ერთმანეთთან და კიდეებთან თანაბარია */
+
+/* დავალება 4 */
+
+.container3{
+    display:flex;
+    justify-content:space-evenly;
+    gap:20px;
+}
+
+/* დავალება 5 */
+
+.container4{
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-start;
+    gap:10px;
+    height:300px;
+    border:2px solid black;
+}
+/* flex-start - ელემენტები ზედა ნაწილში განლაგდება */
+
+/* center - ელემენტები ვერტიკალურად ცენტრში განლაგდება */
+
+/* flex-end - ელემენტები ქვედა ნაწილში განლაგდება */
+
+/* stretch - ელემენტები კონტეინერის სიმაღლეზე გაიწელება (თუ height არ აქვთ მითითებული) */
