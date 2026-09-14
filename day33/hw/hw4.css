@@ -1,0 +1,17 @@
+.container {
+    width: 400px;
+    border: 2px solid blue;
+}
+
+
+.child {
+    width: 100%;
+    padding: 20px;
+    border: 2px solid RED;
+
+    /* 
+        padding და border შედის
+        width: 100%-ში
+    */
+    box-sizing: border-box;
+}

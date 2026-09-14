@@ -1,0 +1,36 @@
+.box-container {
+    font-size: 20px;
+}
+
+/*
+REM ზომას იღებს HTML-ის root ელემენტიდან,
+ამიტომ იერარქიის სიღრმე მის ზომაზე გავლენას არ ახდენს.
+
+EM ზომას იღებს მშობელი ელემენტის font-size-დან,
+ამიტომ იერარქიის სიღრმეში მისი ზომა შეიძლება შეიცვალოს.
+*/
+
+.box-rem {
+    font-size: 1.5rem;
+}
+
+.box-rem p {
+    font-size: 1.2rem;
+}
+
+.box-rem span {
+    font-size: 1.5rem;
+}
+
+
+.box-em {
+    font-size: 1.5em;
+}
+
+.box-em p {
+    font-size: 1.2em;
+}
+
+.box-em span {
+    font-size: 1.5em;
+}

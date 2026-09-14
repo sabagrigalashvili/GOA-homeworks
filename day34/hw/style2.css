@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: pink;
+    font-family: Arial;
+    height: 200vh;
+}
+
+/* Box 1 */
+.navigation {
+    height: 30px;
+    background-color: yellow;
+    border-bottom: 4px solid black;
+    padding: 4px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+/* დიდი ლურჯი კონტეინერი */
+.parent {
+    width: 94%;
+    margin: 0 auto;
+    padding: 15px 20px;
+    background-color: blue;
+    border: 4px solid black;
+}
+
+/* შიდა თეთრი კონტეინერი */
+.content,
+.extra,
+.sticky {
+    border: 4px solid black;
+    margin-bottom: 10px;
+}
+
+/* Box 3 */
+.content {
+    height: 135px;
+    background-color: yellow;
+    padding: 10px;
+    position: relative;
+}
+
+/* Box 2 */
+button {
+    position: absolute;
+    right: 25px;
+    top: 25px;
+
+    background-color: yellow;
+    border: 3px solid black;
+    padding: 8px 12px;
+}
+
+/* Box 4 */
+.sticky {
+    height: 40px;
+    background-color: green;
+    color: white;
+    padding: 7px;
+    position: sticky;
+    top: 30px;
+}
+
+/* Extra content */
+.extra {
+    height: 60px;
+    background-color: yellow;
+    padding: 10px;
+}
+
+button:hover {
+    background-color: orange;
+}

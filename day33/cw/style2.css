@@ -1,0 +1,35 @@
+/* div1 - content-box */
+.div1 {
+    box-sizing: content-box;
+
+    width: 200px;
+    height: 100px;
+
+    padding: 20px;
+
+    border: 5px solid black;
+
+    /* საბოლოო სიგანე:
+        200 + 20 + 20 + 5 + 5 = 250px
+    */
+}
+
+
+/* div2 - border-box */
+.div2 {
+    box-sizing: border-box;
+
+    width: 300px;
+    height: 150px;
+
+    padding: 30px;
+
+    border: 10px solid red;
+
+    /* საბოლოო სიგანე = 300px
+        საბოლოო სიმაღლე = 220px
+
+        რადგან border-box-ში
+        padding და border შედის width/height-ში.
+    */
+}

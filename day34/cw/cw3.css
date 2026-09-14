@@ -1,0 +1,36 @@
+body{
+    height:200vh;
+}
+
+.box {
+    width: 150px;
+    height: 70px;
+    background-color: blue;
+    border: 3px solid black;
+    border-radius: 15px;
+
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+#P1{
+    background-color: red;
+}
+
+#P2{
+    background-color: green;
+}
+
+#P3{
+    background-color: yellow;
+}
+#P4{
+    background-color: orange;
+}
+#P5{
+    background-color: purple;
+}
+#P6{
+    background-color: pink;
+}

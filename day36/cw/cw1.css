@@ -1,0 +1,15 @@
+/* 1) type="number" input-ის ფონი იყოს წითელი */
+input[type="number"] {
+    background-color: red;
+}
+
+/* 2) alt ატრიბუტის მქონე img-ს ჰქონდეს თეთრი border */
+img[alt] {
+    border: 5px solid red;
+}
+
+/* 3) href, რომელიც იწყება https://-ით */
+a[href^="https://"] {
+    color: green;
+    background-color: black;
+}

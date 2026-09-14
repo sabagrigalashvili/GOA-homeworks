@@ -1,0 +1,10 @@
+.box {
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 30px;
+
+    box-sizing: border-box;
+    /*200px + 20px + 20px + 5px + 5px = 250px*/
+}

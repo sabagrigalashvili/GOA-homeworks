@@ -1,0 +1,74 @@
+/* დავალება 1 */
+/* თუ a-ს აქვს target ატრიბუტი */
+a[target] {
+    color: green;
+    background-color: black;
+}
+
+
+/* დავალება 2 */
+/* target-ის მქონე a-ს დამატებითი დიზაინი */
+a[target] {
+    color: red;
+    background-color: blue;
+    border: 2px solid black;
+}
+
+
+/* დავალება 3 */
+/* თუ კლასი არის ABC */
+a[class="ABC"] {
+    background-color: purple;
+    color: white;
+    border: 2px solid black;
+}
+
+
+/* დავალება 4 */
+/* თუ სურათის src იწყება https-ით */
+img[src^="https"] {
+    width: 150px;
+    height: 100px;
+}
+img[src^="R"] {
+    width: 250px;
+    height: 100px;
+}
+
+/* ზოგადი img დიზაინი */
+img {
+    margin: 10px;
+    border-radius: 10px;
+}
+
+
+/* დავალება 5 */
+/* type="text" */
+input[type="text"] {
+    color: green;
+    background-color: black;
+}
+
+
+/* type="number" */
+input[type="number"] {
+    color: black;
+    background-color: red;
+}
+
+
+/* type="email" */
+input[type="email"] {
+    color: white;
+    background-color: blue;
+}
+
+
+/* ყველა input-ის საერთო დიზაინი */
+input {
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 8px;
+    font-size: 16px;
+}

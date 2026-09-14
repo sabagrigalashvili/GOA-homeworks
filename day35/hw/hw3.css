@@ -1,0 +1,26 @@
+p {
+    color: red;
+}
+
+#main-content .text {
+    color: blue;
+}
+
+.wrapper #special-text {
+    color: orange;
+}
+
+div.wrapper p.highlight {
+    color: purple !important;
+}
+
+/*
+საბოლოოდ ტექსტი იქნება PURPLE.
+
+მიზეზი:
+ბოლო selector-ში გამოყენებულია !important,
+რომელიც ჩვეულებრივ წესებზე უფრო პრიორიტეტულია.
+
+ამიტომ green, red, blue და orange-ის ნაცვლად
+საბოლოოდ მიიღება purple.
+*/

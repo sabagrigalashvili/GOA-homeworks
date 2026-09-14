@@ -1,0 +1,14 @@
+.box {
+    width: 300px;
+    padding: 40px;
+    border: 10px solid red;
+    margin: 20px;
+}
+
+.normal {
+    box-sizing: content-box;
+}
+
+.border-box {
+    box-sizing: border-box;
+}
