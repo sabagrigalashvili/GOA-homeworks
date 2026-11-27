@@ -1,0 +1,12 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    width: 600px;
+    background-color: lightgray;
+}
+
+.box {
+    width: 70px;
+    height: 70px;
+    background-color: lightgreen;
+}

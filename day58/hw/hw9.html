@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Has Form</title>
+
+    <style>
+        form {
+            background-color: lightblue;
+            padding: 20px;
+        }
+
+        form:has(input:focus) {
+            background-color: lightgreen;
+        }
+    </style>
+
+</head>
+<body>
+
+    <form>
+        <input type="text">
+        <br><br>
+
+        <input type="email">
+    </form>
+
+</body>
+</html>

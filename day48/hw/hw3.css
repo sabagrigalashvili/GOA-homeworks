@@ -1,0 +1,14 @@
+.products {
+    display: grid; /* პროდუქტებს Grid-ის გამოყენებით ალაგებს */
+    grid-template-columns: repeat(3, 1fr); /* ქმნის 3 თანაბარ სვეტს */
+    gap: 20px; /* ბარათებს შორის დაშორება */
+}
+
+.card {
+    padding: 20px;
+    text-align: center;
+}
+
+.card img {
+    width: 200px; /* სურათის სიგანე */
+}

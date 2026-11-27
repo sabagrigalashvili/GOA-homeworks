@@ -1,0 +1,15 @@
+
+body {
+    background-color: lightblue;
+    text-align: center;
+}
+
+/* ორივე პირობა უნდა შესრულდეს:
+    ეკრანი მაქსიმუმ 768px უნდა იყოს
+    და მოწყობილობა ჰორიზონტალურ მდგომარეობაში უნდა იყოს 
+*/
+@media (max-width: 768px) and (orientation: landscape) {
+    body {
+        background-color: lightgreen;
+    }
+}

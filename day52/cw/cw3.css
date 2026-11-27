@@ -1,0 +1,14 @@
+:root {
+    --div-height: 200px;
+    --border-radius: 20px;
+    --div-color: green;
+    --div-bg: purple;
+}
+
+div {
+    height: var(--div-height);
+    border-radius: var(--border-radius);
+    color: var(--div-color);
+    background-color: var(--div-bg);
+    text-align: center;
+}

@@ -1,0 +1,11 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+}
+
+/* ჩაირთვება ჰორიზონტალურ მდგომარეობაში */
+@media (orientation: landscape) {
+    body {
+        background-color: lightgreen;
+    }
+}

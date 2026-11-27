@@ -1,0 +1,19 @@
+.box {
+    padding: 50px;
+    background-color: lightblue;
+    text-align: center;
+}
+
+/* ეკრანის სიმაღლე სიგანეზე მეტია. */
+@media (orientation: portrait) {
+    .box {
+        background-color: lightgreen;
+    }
+}
+
+/* ეკრანის სიგანე სიმაღლეზე მეტია. */
+@media (orientation: landscape) {
+    .box {
+        background-color: orange;
+    }
+}

@@ -1,0 +1,13 @@
+.banner {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: orange;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .banner {
+        display: none;
+    }
+}

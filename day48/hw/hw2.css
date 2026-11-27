@@ -1,0 +1,8 @@
+.grid {
+    display: grid; /* Grid-სა და Flex-ს შორის განსხვავების საჩვენებლად */
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.flex {
+    display: flex;
+}

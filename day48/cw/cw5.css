@@ -1,0 +1,17 @@
+.car {
+    width: 200px;
+}
+
+.car:hover {
+    animation: drive 2s linear;
+}
+
+@keyframes drive {
+    from {
+        left: 0;
+    }
+
+    to {
+        left: 500px;
+    }
+}

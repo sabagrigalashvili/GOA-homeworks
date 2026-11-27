@@ -1,0 +1,16 @@
+/* screen გამოიყენება ეკრანზე გამოსაჩენად */
+@media screen {
+    body {
+        background-color: lightblue;
+        color: darkblue;
+    }
+}
+
+/* print გამოიყენება ბეჭდვის დროს */
+@media print {
+    body {
+        background-color: white;
+        color: black;
+    }
+}
+

@@ -1,0 +1,7 @@
+.container {
+    display: grid; /* ქმნის Grid ბადეს */
+
+    grid-template-columns: 1fr 1fr 1fr; /* განსაზღვრავს 3 თანაბარ სვეტს */
+
+    grid-template-rows: 100px 100px; /* განსაზღვრავს 2 სტრიქონს */
+}

@@ -1,0 +1,202 @@
+:root {
+    /* დავალება 1 */
+    --card-width: 220px;
+    --card-padding: 20px;
+    --card-shadow: 0 4px 10px gray;
+
+    /* დავალება 2 */
+    --font-size-title: 30px;
+    --font-size-body: 18px;
+
+    /* დავალება 3 */
+    --btn-bg: #6c5ce7;
+    --btn-color: white;
+    --btn-radius: 8px;
+    --btn-hover-bg: #4834d4;
+
+    /* დავალება 5 */
+    --mask-gradient: linear-gradient(
+        to right,
+        transparent 0%,
+        transparent 50%,
+        black 50%,
+        black 100%
+    );
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f2f6;
+    color: #2d3436;
+}
+
+h1 {
+    text-align: center;
+}
+
+h2 {
+    color: #6c5ce7;
+    border-bottom: 2px solid #6c5ce7;
+    padding-bottom: 10px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    border: 1px solid #dfe6e9;
+}
+
+/* დავალება 1 */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: var(--card-width);
+    padding: var(--card-padding);
+    box-shadow: var(--card-shadow);
+    border-radius: 10px;
+    text-align: center;
+    background-color: white;
+}
+
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* დავალება 2 */
+
+.text-title {
+    font-size: var(--font-size-title);
+}
+
+.text-body {
+    font-size: var(--font-size-body);
+    line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+    :root {
+        --font-size-title: 23px;
+        --font-size-body: 15px;
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    section {
+        padding: 15px;
+    }
+}
+
+/* დავალება 3 */
+
+.custom-btn {
+    background-color: var(--btn-bg);
+    color: var(--btn-color);
+    border: none;
+    border-radius: var(--btn-radius);
+    padding: 12px 22px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 5px;
+}
+
+.custom-btn:hover {
+    background-color: var(--btn-hover-bg);
+}
+
+/* დავალება 5 */
+
+.mask-image {
+    width: 100%;
+    max-width: 500px;
+    height: 250px;
+    object-fit: cover;
+    -webkit-mask-image: var(--mask-gradient);
+    mask-image: var(--mask-gradient);
+}
+
+/* დავალება 6 */
+
+.image-gallery {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.image-box {
+    width: 220px;
+    text-align: center;
+}
+
+.image-box img {
+    width: 100%;
+    height: 150px;
+    border: 2px solid #6c5ce7;
+    border-radius: 10px;
+}
+
+.cover-image {
+    object-fit: cover;
+}
+
+.contain-image {
+    object-fit: contain;
+    background-color: #dfe6e9;
+}
+
+.fill-image {
+    object-fit: fill;
+}
+
+/* დავალება 7 */
+
+.animation-box {
+    width: 100%;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px dashed #6c5ce7;
+    padding: 10px;
+    animation: spacing 4s infinite alternate;
+}
+
+.animation-item {
+    width: 50px;
+    height: 50px;
+    background-color: #6c5ce7;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+@keyframes spacing {
+    from {
+        justify-content: space-between;
+    }
+
+    to {
+        justify-content: space-evenly;
+    }
+}
+

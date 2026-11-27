@@ -1,0 +1,9 @@
+.container {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.container div {
+    background-color: lightblue;
+    padding: 20px;
+}

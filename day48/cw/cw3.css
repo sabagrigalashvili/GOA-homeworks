@@ -1,0 +1,8 @@
+.container {
+    display: flow-root;
+}
+
+img {
+    width: 200px;
+    float: left;
+}

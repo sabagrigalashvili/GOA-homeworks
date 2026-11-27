@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>Has Selector</title>
+
+    <style>
+        .box {
+            background-color: lightgray;
+            padding: 30px;
+        }
+
+        .box:has(input:focus) {
+            background-color: lightblue;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <input type="text" placeholder="ჩაწერე რამე">
+    </div>
+
+</body>
+</html>

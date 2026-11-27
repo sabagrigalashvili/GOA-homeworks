@@ -1,0 +1,5 @@
+img {
+    width: 400px;
+    height: 300px;
+    mask-image: linear-gradient(to bottom, transparent 50%, black 50%);
+}

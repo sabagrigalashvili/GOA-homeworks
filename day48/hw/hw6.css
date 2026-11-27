@@ -1,0 +1,19 @@
+.news {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr); /* 4 თანაბარი სვეტი */
+
+    grid-template-rows: 150px 150px 150px; /* 3 სტრიქონი */
+
+    gap: 15px;
+}
+
+.main-news {
+    grid-column: span 2; /* მთავარი ამბავი იკავებს 2 სვეტს */
+    grid-row: span 2; /* მთავარი ამბავი იკავებს 2 სტრიქონს */
+    padding: 25px;
+}
+
+.news-card {
+    padding: 20px;
+}

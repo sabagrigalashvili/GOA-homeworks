@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS დავალებები</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS დავალებები</h1>
+
+    <section>
+        <h2>1. :root და სამი ბარათი</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://picsum.photos/id/10/300/200" alt="ტყე">
+                <h3>ბუნება</h3>
+                <p>ბუნება ლამაზია.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/id/11/300/200" alt="მთა">
+                <h3>მთები</h3>
+                <p>მთები შთამბეჭდავია.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/id/12/300/200" alt="ზღვა">
+                <h3>ზღვა</h3>
+                <p>ზღვა ლამაზ ხედებს ქმნის.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>2. ტექსტი და Responsive Font</h2>
+
+        <h3 class="text-title">ტექნოლოგიები</h3>
+
+        <p class="text-body">
+            ტექნოლოგიები თანამედროვე სამყაროს მნიშვნელოვანი ნაწილია.
+            ისინი გვეხმარება ინფორმაციის მოძიებასა და გაზიარებაში.
+        </p>
+
+        <p class="text-body">
+            CSS-ის ცვლადებით შეგვიძლია ტექსტის ზომის შეცვლა
+            მთელი გვერდისთვის.
+        </p>
+    </section>
+
+    <section>
+        <h2>3. CSS ცვლადები და ღილაკები</h2>
+
+        <button class="custom-btn">პირველი ღილაკი</button>
+        <button class="custom-btn">მეორე ღილაკი</button>
+        <button class="custom-btn">მესამე ღილაკი</button>
+    </section>
+
+    <section>
+        <h2>4. CSS Variables და Media Queries</h2>
+
+        <p>
+            CSS ცვლადები ინახავს მნიშვნელობებს, რომელთა გამოყენებაც
+            სხვადასხვა ელემენტში შეგვიძლია.
+        </p>
+
+        <p>
+            @media საშუალებას გვაძლევს, ეკრანის ზომის მიხედვით
+            შევცვალოთ :root-ში არსებული ცვლადები. ყველა ელემენტი,
+            რომელიც ამ ცვლადებს იყენებს, ავტომატურად განახლდება.
+        </p>
+
+        <p>
+            მაგალითად, პატარა ეკრანზე სათაურის ზომა 30px-დან 23px-მდე,
+            ხოლო ტექსტის ზომა 18px-დან 15px-მდე მცირდება.
+        </p>
+    </section>
+
+    <section>
+        <h2>5. mask-image და Gradient</h2>
+
+        <p>მარცხენა ნახევარი გამჭვირვალეა, მარჯვენა კი გაუმჭვირვალე.</p>
+
+        <img
+            class="mask-image"
+            src="https://picsum.photos/id/1015/800/400"
+            alt="მთებისა და მდინარის ხედი"
+        >
+    </section>
+
+    <section>
+        <h2>6. object-fit</h2>
+
+        <p>
+            object-fit აკონტროლებს, როგორ მოთავსდეს სურათი
+            მისთვის გამოყოფილ სივრცეში.
+        </p>
+
+        <div class="image-gallery">
+            <div class="image-box">
+                <h3>cover</h3>
+                <img class="cover-image"
+                    src="https://picsum.photos/id/1018/400/200"
+                    alt="ტყის ხედი">
+                <p>ავსებს სივრცეს და საჭიროებისას ჭრის სურათს.</p>
+            </div>
+
+            <div class="image-box">
+                <h3>contain</h3>
+                <img class="contain-image"
+                    src="https://picsum.photos/id/1018/400/200"
+                    alt="ტყის ხედი">
+                <p>მთელი სურათი ჩანს.</p>
+            </div>
+
+            <div class="image-box">
+                <h3>fill</h3>
+                <img class="fill-image"
+                    src="https://picsum.photos/id/1018/400/200"
+                    alt="ტყის ხედი">
+                <p>ავსებს სივრცეს და შეიძლება გაიწელოს.</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>7. justify-content ანიმაცია</h2>
+
+        <p>
+            ანიმაცია ცვლის space-between-სა და space-evenly-ს შორის
+            დაშორებას.
+        </p>
+
+        <div class="animation-box">
+            <div class="animation-item">1</div>
+            <div class="animation-item">2</div>
+            <div class="animation-item">3</div>
+            <div class="animation-item">4</div>
+        </div>
+    </section>
+
+</body>
+</html>
+

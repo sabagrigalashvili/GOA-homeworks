@@ -1,0 +1,40 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 150px 150px 150px;
+    gap: 10px;
+}
+
+.container div {
+    border: 3px solid black;
+}
+
+.item1 {
+    background: green;
+    grid-row: 1 / 4;
+}
+
+.item2 {
+    background: green;
+    grid-column: 2 / 4;
+}
+
+.item3 {
+    background: red;
+}
+
+.item4 {
+    background: orange;
+}
+
+.item5 {
+    background: red;
+}
+
+.item6 {
+    background: red;
+}
+
+.item7 {
+    background: orange;
+}

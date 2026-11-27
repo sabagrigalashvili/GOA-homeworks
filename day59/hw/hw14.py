@@ -1,0 +1,4 @@
+matrix = [[10, 20], [30, 40], [50, 60]]
+
+result = [x for row in matrix for x in row]
+print(result)

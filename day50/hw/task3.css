@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+}
+/* flex — ელემენტებს ალაგებს ჰორიზონტალურად ან ვერტიკალურად. */
+.flex {
+    display: flex;
+    gap: 10px;
+}
+/* grid — ელემენტებს ალაგებს სვეტებისა და სტრიქონების ბადეში. */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    gap: 10px;
+}
+/* flow-root — ქმნის ახალ block formatting context-ს,*/
+.flow {
+    display: flow-root;
+    background-color: lightgray;
+    padding: 10px;
+}
+
+.float {
+    float: left;
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+}
+

@@ -1,0 +1,17 @@
+:root {
+    --bg-color: white;
+}
+
+body {
+    background-color: var(--bg-color);
+}
+
+button:active {
+    background-color: black;
+    color: white;
+}
+
+body:has(button:active) {
+    background-color: black;
+    color: white;
+}
